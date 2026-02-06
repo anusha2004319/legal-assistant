@@ -9,6 +9,10 @@ enableCORS = true
 # Performance settings
 maxUploadSize = 100
 
+[browser]
+# Custom browser title
+gatherUsageStats = false
+
 [client]
 # Show "Made with Streamlit" footer
 showErrorDetails = true

@@ -25,11 +25,20 @@ from modules.report_generator import ReportGenerator
 
 # Set page config
 st.set_page_config(
-    page_title="SME Contract Intelligence",
+    page_title="SME Contract Intelligence - AI-Powered Contract Analysis for Indian Businesses",
     page_icon="⚖️",
     layout="wide",
-    initial_sidebar_state="expanded"
+    initial_sidebar_state="expanded",
+    menu_items={
+        "About": "SME Contract Intelligence - AI-Powered Contract Analysis for Indian Businesses"
+    }
 )
+
+# Add meta description
+st.markdown("""
+    <meta name="description" content="SME Contract Intelligence - AI-Powered Contract Analysis for Indian Businesses">
+    <meta name="keywords" content="contract analysis, legal assistant, India, SME, AI, risk assessment">
+""", unsafe_allow_html=True)
 
 # Configure logging
 logging.basicConfig(level=logging.INFO)
