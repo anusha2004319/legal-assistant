@@ -1,0 +1,152 @@
+{
+  "acts": [
+    {
+      "name": "Indian Contract Act, 1872",
+      "sections": [
+        "Section 2(e): Consideration - voluntary act/abstinence",
+        "Section 10: Competency - age, sound mind, not disqualified",
+        "Section 11: Free consent - must be free, not induced by coercion",
+        "Section 14: Coercion - committing act wrongful by law",
+        "Section 23: Consideration against public policy",
+        "Section 55: Implied warranty of title in sale of goods"
+      ],
+      "key_points": [
+        "Agreements must have lawful consideration",
+        "Parties must be competent and of sound mind",
+        "Consent must be free and not induced by fraud",
+        "Contract terms must not violate public policy",
+        "Liability clauses must be reasonable"
+      ]
+    },
+    {
+      "name": "Sale of Goods Act, 1930",
+      "sections": [
+        "Section 12-15: Warranty and representations",
+        "Section 16-20: Performance of contract",
+        "Section 37-59: Rights of unpaid seller",
+        "Section 66: Warranty of title",
+        "Section 72: Damages for non-acceptance"
+      ],
+      "key_points": [
+        "Implied warranty of title and right to sell",
+        "Goods sold with warranty that they are merchantable",
+        "Goods sold with warranty of fitness for purpose",
+        "Breach allows recovery of damages",
+        "Quality standards must be maintained"
+      ]
+    },
+    {
+      "name": "Negotiable Instruments Act, 1881",
+      "sections": [
+        "Section 10: Promissory note - unconditional promise to pay",
+        "Section 11: Bill of exchange - unconditional order to pay",
+        "Section 13: Cheque - bill of exchange payable on demand",
+        "Section 138: Post-dated cheques and penalties"
+      ],
+      "key_points": [
+        "Payment terms must be clear",
+        "Cheques and bills must follow Act requirements",
+        "Penalties for dishonor apply per law",
+        "Financial obligations must be in writing"
+      ]
+    },
+    {
+      "name": "Limited Liability Partnership Act, 2008",
+      "sections": [
+        "Section 2(n): LLP - body corporate",
+        "Section 14: Registration of LLP",
+        "Section 30: Liability of members",
+        "Section 45: Conflict resolution"
+      ],
+      "key_points": [
+        "LLP registration is mandatory",
+        "Members' liability is limited",
+        "Clear partnership agreements required",
+        "Dispute resolution mechanism necessary"
+      ]
+    },
+    {
+      "name": "Companies Act, 2013",
+      "sections": [
+        "Section 2(71): Related party",
+        "Section 188: Related party contracts need approval",
+        "Section 192: Material modification of contracts",
+        "Section 409: Penalties for breach"
+      ],
+      "key_points": [
+        "Related party contracts need board approval",
+        "Material contracts need shareholder approval",
+        "Disclosure requirements apply",
+        "Penalties for non-compliance"
+      ]
+    },
+    {
+      "name": "Information Technology Act, 2000",
+      "sections": [
+        "Section 43: Penalty for hacking",
+        "Section 72: Data protection and confidentiality",
+        "Section 81B: Cyber security rules"
+      ],
+      "key_points": [
+        "Digital signatures have legal validity",
+        "Confidentiality of electronic data protected",
+        "IT contracts require data protection clauses",
+        "Cyber security obligations for vendors"
+      ]
+    },
+    {
+      "name": "Consumer Protection Act, 2019",
+      "sections": [
+        "Section 2(30): Service - consideration",
+        "Section 5: Consumer protection principles",
+        "Section 51: Unfair contract terms",
+        "Section 52-60: Remedies for defects"
+      ],
+      "key_points": [
+        "Consumer rights apply if party is consumer",
+        "Unfair terms are void",
+        "Warranties must be honored",
+        "Compensation available for defects"
+      ]
+    },
+    {
+      "name": "Arbitration and Conciliation Act, 1996",
+      "sections": [
+        "Section 7: Arbitration agreement required",
+        "Section 24-34: Arbitrator appointment",
+        "Section 34: Setting aside award",
+        "Section 47: Enforcement of award"
+      ],
+      "key_points": [
+        "Arbitration clause must be in writing",
+        "Arbitrator must be neutral and competent",
+        "Award is final and binding",
+        "Limited grounds for setting aside award"
+      ]
+    }
+  ],
+  "important_concepts": {
+    "consideration": "Something of value must be exchanged between parties",
+    "competency": "Parties must be of age, sound mind, and legally competent",
+    "consent": "Agreement must be based on free consent without coercion/fraud",
+    "legality": "Contract purpose and terms must be legal",
+    "performance": "Parties must perform obligations as per contract terms",
+    "remedies": "Injured party can claim damages for breach",
+    "limitation_of_liability": "Parties may limit damages but cannot exclude liability for willful misconduct",
+    "indemnification": "One party agrees to compensate other for losses",
+    "confidentiality": "Information must be kept secret as per contract terms",
+    "force_majeure": "Parties not liable for failure due to unforeseen circumstances"
+  },
+  "red_flags_in_indian_context": [
+    "Clauses that violate public policy under ICA",
+    "Unlimited liability without caps",
+    "One-sided indemnification",
+    "Jurisdiction outside India without justification",
+    "Clauses conflicting with Companies Act for related parties",
+    "Data privacy violations under IT Act",
+    "Unfair terms under Consumer Protection Act",
+    "Unilateral amendment rights",
+    "Unilateral termination without cause",
+    "Unduly restrictive non-compete"
+  ]
+}

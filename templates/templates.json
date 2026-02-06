@@ -1,0 +1,182 @@
+{
+  "employment": {
+    "name": "Employment Agreement Template",
+    "key_sections": [
+      "Position and Duties",
+      "Compensation and Benefits",
+      "Term and Termination",
+      "Confidentiality",
+      "Intellectual Property",
+      "Non-Compete",
+      "Dispute Resolution"
+    ],
+    "red_flags": [
+      "Unlimited non-compete period",
+      "Automatic renewal without notice",
+      "Unilateral termination by employer only",
+      "Unrestricted IP assignment",
+      "Penalty clauses without caps"
+    ],
+    "favorable_terms": [
+      "Clear severance terms",
+      "Limited non-compete (max 2 years, specific geographic area)",
+      "Mutual termination rights",
+      "Specific duties and responsibilities",
+      "Clear compensation and benefits"
+    ]
+  },
+  "vendor": {
+    "name": "Vendor/Supplier Agreement Template",
+    "key_sections": [
+      "Products/Services Description",
+      "Payment Terms",
+      "Delivery Schedule",
+      "Quality Standards",
+      "Warranties",
+      "Liability and Indemnity",
+      "Termination"
+    ],
+    "red_flags": [
+      "Unlimited liability for vendor",
+      "Automatic price escalation without cap",
+      "Indefinite exclusivity clause",
+      "Broad indemnification",
+      "One-sided termination rights"
+    ],
+    "favorable_terms": [
+      "Clear payment terms (Net 30/60)",
+      "Capped liability",
+      "Quality standards with recourse",
+      "Defined warranty period",
+      "Mutual termination rights"
+    ]
+  },
+  "lease": {
+    "name": "Lease Agreement Template",
+    "key_sections": [
+      "Property Description",
+      "Rental Amount and Payment Terms",
+      "Lease Duration",
+      "Maintenance and Repairs",
+      "Security Deposit",
+      "Renewal and Termination",
+      "Default and Remedies"
+    ],
+    "red_flags": [
+      "Automatic renewal with difficult cancellation",
+      "Unlimited maintenance obligations on tenant",
+      "Unfair wear-and-tear clauses",
+      "Disproportionate penalty clauses",
+      "Unilateral rent increase rights"
+    ],
+    "favorable_terms": [
+      "Clear renewal notice requirements",
+      "Defined maintenance responsibilities",
+      "Fair deposit terms with interest",
+      "Reasonable notice for termination",
+      "Capped rent increases"
+    ]
+  },
+  "partnership": {
+    "name": "Partnership Deed Template",
+    "key_sections": [
+      "Partners and Capital Contribution",
+      "Profit and Loss Sharing",
+      "Management and Voting",
+      "Decisions and Authority",
+      "Dispute Resolution",
+      "Exit and Dissolution"
+    ],
+    "red_flags": [
+      "Unequal voting despite equal capital",
+      "No clear exit mechanism",
+      "Vague profit sharing",
+      "No succession plan",
+      "Unlimited liability clause"
+    ],
+    "favorable_terms": [
+      "Clear capital contribution and ownership",
+      "Proportional profit sharing",
+      "Defined decision-making process",
+      "Clear exit and buy-out terms",
+      "Dispute resolution mechanism"
+    ]
+  },
+  "service": {
+    "name": "Service Agreement Template",
+    "key_sections": [
+      "Services Description",
+      "Service Levels and Performance",
+      "Compensation and Billing",
+      "Term and Termination",
+      "Confidentiality",
+      "Limitations of Liability",
+      "Support and Maintenance"
+    ],
+    "red_flags": [
+      "Vague service level agreements",
+      "Unlimited revisions/scope",
+      "No performance guarantees",
+      "Unfair termination terms",
+      "Unlimited liability"
+    ],
+    "favorable_terms": [
+      "Clear SLA with metrics",
+      "Defined scope of work",
+      "Change request process",
+      "Capped liability",
+      "Reasonable termination notice"
+    ]
+  },
+  "nda": {
+    "name": "Non-Disclosure Agreement Template",
+    "key_sections": [
+      "Definition of Confidential Information",
+      "Permitted Use",
+      "Obligations of Receiving Party",
+      "Duration",
+      "Return of Information",
+      "Remedy for Breach"
+    ],
+    "red_flags": [
+      "Perpetual confidentiality obligations",
+      "Overly broad definition of confidential info",
+      "One-sided disclosure obligations",
+      "No exceptions for public information",
+      "Unreasonable remedies"
+    ],
+    "favorable_terms": [
+      "Limited to 2-3 years",
+      "Clear definition of confidential info",
+      "Exceptions for public domain info",
+      "Mutual obligations",
+      "Reasonable remedies"
+    ]
+  },
+  "ip_license": {
+    "name": "IP License Agreement Template",
+    "key_sections": [
+      "Licensed IP Description",
+      "License Grant and Scope",
+      "Restrictions and Limitations",
+      "Royalty and Payment",
+      "Term and Termination",
+      "Confidentiality",
+      "Warranty and Infringement"
+    ],
+    "red_flags": [
+      "Full IP transfer instead of license",
+      "Unreasonable royalty rates",
+      "Perpetual license without review",
+      "Automatic renewal",
+      "Broad indemnification on licensee"
+    ],
+    "favorable_terms": [
+      "Clear scope of license (exclusive/non-exclusive)",
+      "Defined territory and duration",
+      "Reasonable royalty terms",
+      "Clear modification rights",
+      "Balanced indemnification"
+    ]
+  }
+}

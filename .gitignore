@@ -1,0 +1,79 @@
+# Git ignore file for Legal Assistant
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-workspace
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+/tmp/
+*.tmp
+*.temp
+*.log
+
+# Generated files
+/exports/
+/audit_logs/
+*.pdf
+*.docx
+*.xlsx
+*.csv
+
+# Spacy models (large files)
+/en_core_web_sm-3.7.2
+
+# Cache
+.cache/
+*.cache
+
+# OS specific
+Thumbs.db
+.DS_Store
+
+# Project specific
+config_local.py
+debug_*.py
+test_contracts/
+scratch/

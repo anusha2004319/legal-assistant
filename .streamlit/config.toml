@@ -1,0 +1,25 @@
+[server]
+# Allow external access from any IP
+headless = true
+address = "0.0.0.0"
+port = 8501
+enableXsrfProtection = true
+enableCORS = true
+
+# Performance settings
+maxUploadSize = 100
+
+[client]
+# Show "Made with Streamlit" footer
+showErrorDetails = true
+toolbarMode = "viewer"
+
+[logger]
+level = "info"
+
+[theme]
+primaryColor = "#1f77b4"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f0f2f6"
+textColor = "#262730"
+font = "sans serif"

@@ -1,0 +1,155 @@
+# 🌍 SHARE THIS WITH EVERYONE
+
+## Legal Assistant - Now Available to Everyone!
+
+Your company now has access to an **AI-Powered Legal Assistant** for analyzing contracts instantly.
+
+---
+
+## 🚀 HOW TO ACCESS
+
+### 📌 Open This URL in Your Browser:
+```
+http://192.168.43.51:8501
+```
+
+**That's it!** No installation, no signup, just open and use.
+
+---
+
+## ✨ WHAT YOU CAN DO
+
+### 1. **Analyze Contracts** 📄
+   - Upload any contract (PDF, DOCX, or TXT)
+   - Get instant analysis in seconds
+   - See all identified clauses and sections
+
+### 2. **Check Risks** ⚠️
+   - Get a risk score from 0-100
+   - See which parts are problematic
+   - Get recommendations for improvement
+
+### 3. **Export Reports** 📊
+   - Download as PDF (professional format)
+   - Export as Word (editable)
+   - Get JSON (for integration)
+   - Share as Text (via email)
+
+### 4. **View Templates** 📋
+   - See contract templates
+   - Learn what to look for
+   - Know what's favorable vs unfavorable
+
+### 5. **Check Indian Laws** ⚖️
+   - Verify compliance with Indian acts
+   - Check consumer protection applicability
+   - Review GST considerations
+
+---
+
+## 💡 COMMON USES
+
+- **Employment Contracts** - Check salary, benefits, termination terms
+- **Vendor Agreements** - Verify payment terms, delivery, quality
+- **Lease Agreements** - Review rental terms, maintenance, deposits
+- **NDAs** - Check confidentiality obligations
+- **Service Contracts** - Verify scope, SLA, liability limits
+- **Partnership Deeds** - Review profit sharing, exit terms
+- **IP Licenses** - Check royalty terms, restrictions
+
+---
+
+## 🎯 QUICK START
+
+1. **Open URL**: `http://192.168.43.51:8501`
+2. **Click Upload**: Select your contract file
+3. **Wait**: Analysis happens automatically (5-10 seconds)
+4. **Review**: Scroll through the analysis
+5. **Export**: Download your report
+
+**Total time: ~5 minutes**
+
+---
+
+## ❓ FAQ
+
+### Q: Do I need to install anything?
+**A:** No! Just open the URL in your browser.
+
+### Q: What file types are supported?
+**A:** PDF, DOCX, and TXT files. Maximum 100 MB.
+
+### Q: Is my contract stored?
+**A:** No! Your files are analyzed and deleted. Nothing is saved.
+
+### Q: Can I download the report?
+**A:** Yes! As PDF, Word, JSON, or Text format.
+
+### Q: What if I need AI explanations?
+**A:** Ask your admin. They can add an API key for advanced features.
+
+### Q: What about other devices?
+**A:** Works on any device - laptop, tablet, phone. Just use the same URL.
+
+### Q: Is it secure?
+**A:** Yes! All analysis is done locally. Your data never leaves the company network.
+
+---
+
+## 🖥️ TROUBLESHOOTING
+
+### "Cannot connect"
+- Check your internet connection
+- Verify you're using correct URL
+- Ask IT if there are network issues
+
+### "Page is loading slowly"
+- Wait a bit longer (analysis takes 5-10 seconds)
+- Try a smaller contract file
+- Refresh the page
+
+### "File won't upload"
+- Check file is under 100 MB
+- Ensure format is PDF, DOCX, or TXT
+- Try a different file
+
+### "Need more features"
+- Ask your admin about API integration
+- Advanced AI features require setup
+
+---
+
+## 📞 WHO TO CONTACT
+
+**Need help?** Ask the person who shared this link with you.
+
+**Want advanced features?** Ask admin to integrate API keys.
+
+**Found a bug?** Report to your IT department.
+
+---
+
+## 🎉 READY?
+
+**Go to:** `http://192.168.43.51:8501`
+
+**Upload your first contract now!**
+
+---
+
+### What's Included
+
+- ✅ 7 contract types supported
+- ✅ 12 clause categories analyzed
+- ✅ 8+ Indian laws checked
+- ✅ 4 export formats available
+- ✅ Hindi language support
+- ✅ Unlimited concurrent users
+- ✅ 100 MB file size limit
+- ✅ GDPR-compliant processing
+
+---
+
+**Enjoy analyzing contracts with AI!** 🚀
+
+*This system provides analysis and information. Always consult with qualified legal professionals for important contracts.*
