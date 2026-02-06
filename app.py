@@ -1,5 +1,6 @@
 """
-Streamlit UI for Legal Assistant
+Streamlit UI for SME Contract Intelligence
+AI-Powered Contract Analysis for Indian Businesses
 Main application interface
 """
 import streamlit as st
@@ -24,7 +25,7 @@ from modules.report_generator import ReportGenerator
 
 # Set page config
 st.set_page_config(
-    page_title="Legal Assistant for SMEs",
+    page_title="SME Contract Intelligence",
     page_icon="⚖️",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -110,7 +111,7 @@ class LegalAssistantApp:
         """Run the main application"""
         # Sidebar navigation
         with st.sidebar:
-            st.title("⚖️ Legal Assistant")
+            st.title("⚖️ SME Contract Intelligence")
             
             page = st.radio(
                 "Select Page",
@@ -142,11 +143,11 @@ class LegalAssistantApp:
     def show_home(self):
         """Show home page"""
         st.markdown(
-            '<p class="main-header">GenAI Legal Assistant for SMEs</p>',
+            '<p class="main-header">SME Contract Intelligence</p>',
             unsafe_allow_html=True
         )
         st.markdown(
-            '<p class="sub-header">Understand Contracts. Identify Risks. Get Actionable Advice.</p>',
+            '<p class="sub-header">AI-Powered Contract Analysis for Indian Businesses</p>',
             unsafe_allow_html=True
         )
 
@@ -575,10 +576,11 @@ class LegalAssistantApp:
 
     def show_about(self):
         """Show about page"""
-        st.title("ℹ️ About Legal Assistant")
+        st.title("ℹ️ About SME Contract Intelligence")
 
         st.markdown("""
-        ### GenAI-Powered Legal Assistant for Indian SMEs
+        ### SME Contract Intelligence
+        **AI-Powered Contract Analysis for Indian Businesses**
 
         This application helps small and medium business owners understand complex contracts,
         identify potential legal risks, and receive actionable advice in plain language.

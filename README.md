@@ -1,7 +1,7 @@
-# Legal Assistant for SMEs - Setup Guide
+# SME Contract Intelligence - Setup Guide
 
 ## Overview
-GenAI-powered legal assistant that helps small and medium business owners understand complex contracts, identify risks, and receive actionable advice in plain language.
+SME Contract Intelligence is an AI-powered contract analysis platform designed for Indian businesses. It helps small and medium business owners understand complex contracts, identify risks, and receive actionable advice in plain language.
 
 ## Installation
 

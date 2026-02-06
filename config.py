@@ -1,5 +1,6 @@
 """
-Configuration file for Legal Assistant
+Configuration file for SME Contract Intelligence
+AI-Powered Contract Analysis for Indian Businesses
 """
 import os
 from pathlib import Path
